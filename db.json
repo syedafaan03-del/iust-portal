@@ -1,0 +1,195 @@
+{
+  "faculty": [
+    {
+      "id": 1,
+      "name": "Dr. Muzafar Rasool",
+      "department": "Computer Science",
+      "room": "Block IV - S01",
+      "building": "Block IV",
+      "floor": "2nd Floor",
+      "photo": "https://i.pravatar.cc/150?u=m.rasool",
+      "availability": {
+        "monday": [
+          "09:00",
+          "10:00",
+          "11:00",
+          "12:00",
+          "14:00"
+        ],
+        "tuesday": [
+          "09:00",
+          "10:00",
+          "11:00",
+          "12:00",
+          "15:00"
+        ],
+        "wednesday": [
+          "11:00",
+          "14:00",
+          "16:00"
+        ],
+        "thursday": [
+          "10:00"
+        ],
+        "friday": [
+          "09:00",
+          "11:00"
+        ]
+      },
+      "privacySettings": {
+        "showSchedule": true,
+        "showLocation": true
+      }
+    },
+    {
+      "id": 2,
+      "name": "Dr. Sajad A. Lone",
+      "department": "Computer Science",
+      "room": "Block IV - F02 (HOD)",
+      "building": "Block IV",
+      "floor": "1st Floor",
+      "photo": "https://i.pravatar.cc/150?u=s.lone",
+      "availability": {
+        "monday": [
+          "09:00",
+          "11:00"
+        ],
+        "tuesday": [
+          "10:00",
+          "14:00",
+          "15:00"
+        ],
+        "wednesday": [],
+        "thursday": [
+          "10:00",
+          "13:00"
+        ],
+        "friday": []
+      },
+      "privacySettings": {
+        "showSchedule": true,
+        "showLocation": false
+      }
+    },
+    {
+      "id": 4,
+      "name": "Prof. Shakir A. Bhat",
+      "department": "Management Studies",
+      "room": "Block I - AB-16",
+      "building": "Block I",
+      "floor": "Ground Floor",
+      "photo": "https://i.pravatar.cc/150?u=s.bhat",
+      "availability": {
+        "monday": [
+          "09:00",
+          "11:00"
+        ],
+        "tuesday": [
+          "10:00",
+          "14:00"
+        ],
+        "wednesday": [],
+        "thursday": [
+          "10:00"
+        ],
+        "friday": []
+      },
+      "privacySettings": {
+        "showSchedule": true,
+        "showLocation": true
+      }
+    }
+  ],
+  "appointments": [
+    {
+      "id": 101,
+      "studentName": "Syed Afaan",
+      "facultyId": 1,
+      "date": "2025-10-31",
+      "time": "15:58",
+      "purpose": "Thesis Discussion",
+      "status": "rescheduled"
+    },
+    {
+      "id": 102,
+      "studentName": "Snober",
+      "facultyId": 1,
+      "date": "2025-10-31",
+      "time": "16:03",
+      "purpose": "Project Guidance",
+      "status": "rescheduled"
+    },
+    {
+      "id": 1758957673535,
+      "studentName": "Syed Afaan",
+      "facultyId": 1,
+      "date": "2025-10-31",
+      "time": "11:00",
+      "purpose": "dvdfv",
+      "status": "approved"
+    },
+    {
+      "id": 1758957944297,
+      "studentName": "Syed Afaan",
+      "facultyId": 1,
+      "date": "2025-11-13",
+      "time": "10:00",
+      "purpose": "l",
+      "status": "approved"
+    },
+    {
+      "id": 1759071237612,
+      "studentName": "Syed Afaan",
+      "facultyId": 1,
+      "date": "2025-09-22",
+      "time": "10:00",
+      "purpose": "qwq",
+      "status": "approved"
+    },
+    {
+      "id": 1759071439154,
+      "studentName": "Syed Afaan",
+      "facultyId": 1,
+      "date": "2025-09-29",
+      "time": "14:00",
+      "purpose": "qwdq",
+      "status": "pending"
+    },
+    {
+      "id": 1759120257445,
+      "studentName": "Syed Afaan",
+      "facultyId": 1,
+      "date": "2025-09-29",
+      "time": "10:00",
+      "purpose": "dfij",
+      "status": "pending"
+    }
+  ],
+  "users": [
+    {
+      "id": "f01",
+      "name": "Dr. Muzafar Rasool",
+      "email": "m.rasool@i.com",
+      "password": "$2a$10$JfVsXSRtIAxSnYoVAZXBcuw4W33Uj1fz0zUT9GWKNSEP6bcxhl90a",
+      "role": "faculty",
+      "facultyId": 1
+    },
+    {
+      "id": "s01",
+      "name": "Syed Afaan",
+      "email": "afaan@s.com",
+      "password": "$2a$10$q/MAaYf6xIiW4tVNgENSb.pTdkwOWiQNSfoD448UuQbfWodj6oLjS",
+      "role": "student"
+    },
+    {
+      "id": "u1759384339510",
+      "name": "syed afaan",
+      "email": "syedafaan03@gmail.com",
+      "password": "$2a$10$Fg5IG9T8DR5Jg6FbB3Bb0OF/miEKmjpwm1tKSlRr.WWzFm9GFD//K",
+      "phone": "09797915262",
+      "role": "student",
+      "yearSemester": "2nd Year",
+      "department": "English Language & Literature"
+    }
+  ]
+}
